@@ -1,0 +1,27 @@
+Data Quality Summary
+
+1. The fund_master dataset contains mutual fund scheme details including AMFI code, fund house, category, sub-category, risk category, benchmark, expense ratio, and fund manager information.
+
+2. The nav_history dataset contains historical NAV records mapped through the AMFI code.
+
+3. Validation was performed to confirm that every AMFI code in the fund_master dataset exists in the nav_history dataset.
+
+4. Results:
+
+   * Total missing AMFI codes: 0
+   * All AMFI codes from fund_master were successfully found in nav_history.
+
+5. Fund Master Exploration:
+
+   * Unique Fund Houses: 10
+   * Unique Categories: 2 (Equity, Debt)
+   * Unique Sub-Categories: 12
+   * Unique Risk Categories: 5
+
+6. AMFI Scheme Code Structure:
+
+   * AMFI codes serve as unique identifiers for mutual fund schemes.
+   * These codes are used to link scheme information with NAV history and other mutual fund datasets.
+
+Conclusion:
+The datasets demonstrate good referential integrity between fund_master and nav_history. No missing AMFI code mappings were identified during validation.
